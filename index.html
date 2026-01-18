@@ -2,16 +2,42 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <title>Country API Viewer</title>
+  <title>Country API Explorer</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
-  <h1>🌍 Country Information Viewer</h1>
+  <header>
+    <h1>🌍 Country API Explorer</h1>
+    <p class="subtitle">Search, filter, and explore countries across the world</p>
+  </header>
+
+  <section class="controls">
+    <input type="text" id="searchInput" placeholder="Search by country name..." />
+
+    <select id="regionFilter">
+      <option value="all">All Regions</option>
+      <option value="Africa">Africa</option>
+      <option value="Americas">Americas</option>
+      <option value="Asia">Asia</option>
+      <option value="Europe">Europe</option>
+      <option value="Oceania">Oceania</option>
+    </select>
+
+    <select id="sortPopulation">
+      <option value="none">Sort by Population</option>
+      <option value="asc">Population: Low → High</option>
+      <option value="desc">Population: High → Low</option>
+    </select>
+  </section>
 
   <div id="status" class="status"></div>
 
   <div id="countries" class="countries-container"></div>
+
+  <div class="load-more-container">
+    <button id="loadMoreBtn">Load More</button>
+  </div>
 
   <script src="script.js"></script>
 </body>

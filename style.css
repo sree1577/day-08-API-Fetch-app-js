@@ -1,31 +1,71 @@
-body {
-  font-family: Arial, sans-serif;
-  background: #eef2f5;
-  margin: 0;
-  padding: 20px;
+* {
+  box-sizing: border-box;
 }
 
-h1 {
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: #f4f6f8;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background: #1e293b;
+  color: white;
+  padding: 30px 20px;
   text-align: center;
+}
+
+.subtitle {
+  opacity: 0.8;
+  margin-top: 6px;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 20px;
+  justify-content: center;
+  background: #ffffff;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.controls input,
+.controls select {
+  padding: 10px 12px;
+  font-size: 14px;
+  border-radius: 6px;
+  border: 1px solid #cbd5e1;
+  min-width: 180px;
 }
 
 .status {
   text-align: center;
   margin: 20px;
-  font-size: 18px;
+  font-size: 16px;
 }
 
 .countries-container {
+  padding: 20px;
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
   gap: 20px;
 }
 
 .country {
-  background: #fff;
-  border-radius: 10px;
+  background: white;
+  border-radius: 12px;
   overflow: hidden;
-  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+
+.country:hover {
+  transform: translateY(-4px);
 }
 
 .country img {
@@ -45,5 +85,24 @@ h1 {
 .country-info p {
   margin: 4px 0;
   font-size: 14px;
-  color: #444;
+  color: #475569;
+}
+
+.load-more-container {
+  text-align: center;
+  padding: 20px;
+}
+
+.load-more-container button {
+  padding: 10px 20px;
+  font-size: 15px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  background: #2563eb;
+  color: white;
+}
+
+.load-more-container button:hover {
+  background: #1d4ed8;
 }
